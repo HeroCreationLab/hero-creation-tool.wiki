@@ -1,5 +1,3 @@
-## FAQ
-
 * ### Why clicking on the avatar/token or the buttons do nothing / cause an error message  ?
 
 DMs shouldn't experience this, but if you are a player, ask your DM to give you permission to ***Upload New Files*** and ***Use File Browser***.
