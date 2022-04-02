@@ -1,3 +1,5 @@
+ > _**WIKI UNDER CONSTRUCTION !**_
+
 Custom content is added simply by creating compendia for each type of items handled, filling them with vanilla Foundry VTT items you create *-items in the foundry meaning - been "entities you link to an actor", not items like a sword of a torch-*, and linking to those compendia in the module settings. If you already have compendia with appropriate items, you can just link to them.
 
 After you created and edited an item to your hearts' content, you need to add the item to the appropriate Custom Compendium. On the module settings you will find a button to select all the appropriate compendia for each item type supported.
