@@ -14,11 +14,11 @@ The module makes some assumptions to understand how to link and differentiate it
 
 - Racial Features are *Feature*-type items that have the race/subrace they belong to as their sole requirement (e.g. "High Elf" will make this item an extra, custom feature for High Elves).
 
-- Classes are *Class*-type items with no requirements.
+- Classes are *Class*-type items. If they have _Item Grant_ advancements, those Features are added to the created hero if the level is appropriate.
 
-- Class Features are *Feature*-type items with "[class name] [level]" as requirement (e.g. "Warlord 1" will make a feature for a custom class named "Warlord").*
+- Subclasses are *Subclass*-type items. If they have _Item Grant_ advancements, those Features are added to the created hero if the level is appropriate.
 
-- Background Features are *Feature*-type items that have the "Background" source and a background name as Requirement. All found Background Names will be added to the background selector.
+- Backgrounds are *Background*-type items. If they have _Item Grant_ advancements, those Features are added to the created hero.
 
 - Spells are *Spell*-type items.*
 
