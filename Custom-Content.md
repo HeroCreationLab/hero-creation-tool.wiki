@@ -23,5 +23,3 @@ The module makes some assumptions to understand how to link and differentiate it
 - Spells are *Spell*-type items.*
 
 - Feats are *Feature*-type items.
-
-> \* *Please remember that the tool at the moment only assists in making 1st level characters, so things like class features higher-than-first-level or spells other than cantrips and 1st level spells are ignored by the tool for now.*
